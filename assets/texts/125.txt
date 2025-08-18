@@ -1,0 +1,5 @@
+There are 5 rosette squares.
+--- RECORDSEPARATOR ---
+If you land on a rosette square you get another throw of the 
+--- RECORDSEPARATOR ---
+dice and your piece is safe from enemy attack.

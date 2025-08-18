@@ -1,0 +1,5 @@
+To play the game you use special dice, pyramids with notches 
+--- RECORDSEPARATOR ---
+on two of the corners. Once you've thrown the dice, count the 
+--- RECORDSEPARATOR ---
+number of notches facing upwards and that's your score.

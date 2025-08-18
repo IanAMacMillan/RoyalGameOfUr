@@ -1,0 +1,2 @@
+instructionsMode = true;
+stop();

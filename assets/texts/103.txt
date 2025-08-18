@@ -1,0 +1,5 @@
+This is the board. The aim of the game is to get all of your 
+--- RECORDSEPARATOR ---
+pieces all the way around. If an enemy piece lands on your 
+--- RECORDSEPARATOR ---
+piece then your piece is sent home.

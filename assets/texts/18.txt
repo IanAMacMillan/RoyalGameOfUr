@@ -1,0 +1,3 @@
+Ur is a game for two 
+--- RECORDSEPARATOR ---
+players, with 6 pieces each
